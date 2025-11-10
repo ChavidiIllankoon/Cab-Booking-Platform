@@ -1,0 +1,10 @@
+booking1,rider1,driver1,Colombo,Kandy,25.0,2025-05-01T10:00:00,completed
+booking2,rider2,driver2,Galle,Matara,15.0,2025-05-02T12:30:00,pending
+booking3,rider3,driver3,Kandy,Colombo,20.0,2025-05-03T09:15:00,completed
+booking4,rider4,driver4,Colombo,Galle,30.0,2025-05-04T14:00:00,cancelled
+booking5,rider5,driver5,Matara,Colombo,22.0,2025-05-05T11:45:00,completed
+booking6,rider6,driver6,Galle,Kandy,18.0,2025-05-06T16:20:00,pending
+booking7,rider7,driver7,Colombo,Matara,27.0,2025-05-07T08:30:00,completed
+booking8,rider8,driver8,Kandy,Galle,19.0,2025-05-08T13:10:00,completed
+booking9,rider9,driver9,Colombo,Kandy,24.0,2025-05-09T15:50:00,pending
+booking10,rider10,driver10,Matara,Galle,16.0,2025-05-10T17:00:00,completed

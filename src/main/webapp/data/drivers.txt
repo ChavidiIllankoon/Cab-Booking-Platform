@@ -1,0 +1,10 @@
+driver1,Upul,password123,4.5,true
+driver2,Rajesh,password123,4.2,true
+driver3,Suresh,password123,4.8,true
+driver4,Kamal,password123,4.0,false
+driver5,Nimal,password123,4.7,true
+driver6,Arun,password123,3.9,false
+driver7,Sunil,password123,4.3,true
+driver8,Vinod,password123,4.6,true
+driver9,Manoj,password123,4.1,false
+driver10,Ajith,password123,4.4,true

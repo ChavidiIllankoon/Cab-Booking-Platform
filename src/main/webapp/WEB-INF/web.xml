@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+  <display-name>Cab Rental Platform</display-name>
+
+  <!-- Welcome File List -->
+  <welcome-file-list>
+    <welcome-file>pages/index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <!-- Servlet Definitions -->
+  <servlet>
+    <servlet-name>VehicleServlet</servlet-name>
+    <servlet-class>controller.VehicleServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>controller.LoginServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>controller.RegisterServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>AdminServlet</servlet-name>
+    <servlet-class>controller.AdminServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>BookingServlet</servlet-name>
+    <servlet-class>controller.BookingServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>UserServlet</servlet-name>
+    <servlet-class>controller.UserServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>controller.LogoutServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>ManageDriversServlet</servlet-name>
+    <servlet-class>controller.ManageDriversServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>ManageRidersServlet</servlet-name>
+    <servlet-class>controller.ManageRidersServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>ManageBookingsServlet</servlet-name>
+    <servlet-class>controller.ManageBookingsServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>ManageVehiclesServlet</servlet-name>
+    <servlet-class>controller.ManageVehiclesServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>DriverServlet</servlet-name>
+    <servlet-class>controller.DriverServlet</servlet-class>
+  </servlet>
+
+  <!-- Servlet Mappings -->
+  <servlet-mapping>
+    <servlet-name>VehicleServlet</servlet-name>
+    <url-pattern>/vehicles</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/LoginServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/RegisterServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>AdminServlet</servlet-name>
+    <url-pattern>/AdminServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>BookingServlet</servlet-name>
+    <url-pattern>/BookingServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>UserServlet</servlet-name>
+    <url-pattern>/UserServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>ManageDriversServlet</servlet-name>
+    <url-pattern>/ManageDriversServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>ManageRidersServlet</servlet-name>
+    <url-pattern>/ManageRidersServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>ManageBookingsServlet</servlet-name>
+    <url-pattern>/ManageBookingsServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>ManageVehiclesServlet</servlet-name>
+    <url-pattern>/ManageVehiclesServlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>DriverServlet</servlet-name>
+    <url-pattern>/DriverServlet</url-pattern>
+  </servlet-mapping>
+
+</web-app>

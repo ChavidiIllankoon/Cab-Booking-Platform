@@ -1,0 +1,14 @@
+admin1,admin,admin123,admin@rideeasy.com,admin
+admin2,superadmin,admin123,admin2@rideeasy.com,admin
+rider1,rider1,rider123,john.doe@email.com,active
+rider2,rider2,rider123,jane.smith@email.com,active
+rider3,rider3,rider123,alex.brown@email.com,active
+rider4,rider4,rider123,lisa.white@email.com,active
+rider5,rider5,rider123,michael.green@email.com,active
+rider6,rider6,rider123,emily.johnson@email.com,active
+rider7,rider7,rider123,david.kumar@email.com,active
+rider8,rider8,rider123,nina.fernandez@email.com,active
+rider9,rider9,rider123,li.wei@email.com,active
+rider10,rider10,rider123,abdul.rahman@email.com,active
+c6820baf-6984-4ff4-ac5e-8358e44f9d96,Vihanga,Vihanga@2004,vihangajayasundara1@gmail.com,driver
+fcb8657e-f0d9-4fca-9866-fbb91fb40527,pesara,pesara123,pesara@gmail.com,user
